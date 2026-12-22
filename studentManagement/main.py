@@ -80,8 +80,6 @@ class MeritStudents(Student):
     def display(self):
         super().display()
         print("Scholarship: ",self.scholarship)
-
-
 #MULTITHREADING
 def generate_report():
     print("\n Report generation Started....")
